@@ -15,6 +15,8 @@ Efter det så ska man kunna spela försten till 3 och försten till 5.
 
 Sedan ska man kunna logga in där man kan se hur många vinster och hur många förluster man har. Denna funktionalitet tar jag från assignment 4 men ändrar hur det ser ut när man är inloggad och behöver även ändra databasen att innehålla mer information.
 
-Om tid finns så ska man kunna utmana andra medlemmar i ett bo1.
+Om tid finns så ska man kunna:
+- utmana andra medlemmar i ett bo1. 
+- spela mot en bot som väljer beroende på statistik
 
 ##Manuella tester
