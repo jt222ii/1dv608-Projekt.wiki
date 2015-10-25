@@ -16,9 +16,14 @@ Efter det så ska man kunna spela försten till 3 och försten till 5.  -> klart
 Sedan ska man kunna logga in där man kan se hur många vinster och hur många förluster man har. Denna funktionalitet tar jag från assignment 4 men ändrar hur det ser ut när man är inloggad och behöver även ändra databasen att innehålla mer information. -> klart
 
 Om tid finns så ska man kunna:
-- spela mot en smartare bot.
+- spela mot en smartare bot -> Klart(boten känner nu igen vissa mönster och kontrar dem korrekt. Går alltid lägga till så den ser fler och mer komplexa mönster om man vill)
 
 ##Manuella tester
  - Väljer man först till 3 eller 5 så ska detta visas på spelplanen
  - När man loggat in ser man vem man är inloggad som samt hur många vinster och förluster man har
  - Man ska kunna trycka på länken "play casual" för att köra med oändligt antal rundor.
+Tester för extrakraven
+ - Trycker man alla valen klockvis (sten->sax->påse->sten->sax->påse...) så ska datorn till slut kontra det.
+ - Trycker man samma val hela tiden ska datorn kontra det.
+ - Trycker man alternativt mellan två ska datorn kontra det.
+ - Trycker man på alla tre men varannan gång väljer man alltid samma så ska datorn kontra det.
