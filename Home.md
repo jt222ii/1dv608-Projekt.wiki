@@ -21,4 +21,4 @@ Om tid finns så ska man kunna:
 ##Manuella tester
  - Väljer man först till 3 eller 5 så ska detta visas på spelplanen
  - När man loggat in ser man vem man är inloggad som samt hur många vinster och förluster man har
- - Man ska kunna trycka på en länk för att köra med oändligt antal rundor.
+ - Man ska kunna trycka på länken "play casual" för att köra med oändligt antal rundor.
