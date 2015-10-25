@@ -11,12 +11,14 @@ Om även detta gick att implementera snabbt så ska man kunna logga on och därm
 ##Krav
 Först och främst ska man överhuvud taget kunna spela sten sax påse mot datorn utan några restriktioner. -> Klart
 
-Efter det så ska man kunna spela försten till 3 och försten till 5. 
+Efter det så ska man kunna spela försten till 3 och försten till 5.  -> klart
 
-Sedan ska man kunna logga in där man kan se hur många vinster och hur många förluster man har. Denna funktionalitet tar jag från assignment 4 men ändrar hur det ser ut när man är inloggad och behöver även ändra databasen att innehålla mer information.
+Sedan ska man kunna logga in där man kan se hur många vinster och hur många förluster man har. Denna funktionalitet tar jag från assignment 4 men ändrar hur det ser ut när man är inloggad och behöver även ändra databasen att innehålla mer information. -> klart
 
 Om tid finns så ska man kunna:
-- utmana andra medlemmar i ett bo1. 
-- spela mot en bot som väljer beroende på statistik
+- spela mot en smartare bot.
 
 ##Manuella tester
+ - Väljer man först till 3 eller 5 så ska detta visas på spelplanen
+ - När man loggat in ser man vem man är inloggad som samt hur många vinster och förluster man har
+ - Man ska kunna trycka på en länk för att köra med oändligt antal rundor.
