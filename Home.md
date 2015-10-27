@@ -2,7 +2,7 @@
 Projekt i PHP
 
 ##Vision
-Projektet ska vara ett ganska simpelt sten sax påse spel. Till att börja med ska det att bara simpelt gå att köra mot datorn i tre eller fem rundor. 
+Projektet ska vara ett ganska simpelt sten sax påse spel. Till att börja med ska det att bara simpelt gå att köra mot datorn i tre eller fem rundor. Från början var det tänkt att man skulle kunna spela mot varandra över nätet men efter en diskussion med Andreas så kändes det bättre att först göra så man först bara kan spela mot datorn för lättare kunna få något fungerande innan man lägger till mer funktionalitet. 
 
 Efter det så ska det implementeras andra svårighetsgrader där datorn inte längre bara slumpar vad de väljer utan kollar på chanser vad som väljs beroende på statistik som fåtts.
 
@@ -39,6 +39,7 @@ Jag fick som jag ville ett fungerande sten sax påse spel där man kan möta dat
 Spelar man mot datorn utan bestämt antal rundor så har jag gjort en liten lätt AI på datorn som upptäcker ett antal olika mönster som spelaren gör. Just nu kan man självklart lista ut dessa och undvika dem men nu är det inte helt på slump.
 
 ##Problem
-Hade ett ganska stort problem med 000webhost då det inte stödde "CURL" som jag använde för att kolla att den URL man skickar in när man byter bild är en bild. Jag fick därför istället bara kolla så att man skickar in en url och sätta det till visningsbild oavsett om det leder till en bild eller ej. Det kan därför bara bli en broken link som bild. Detta var ett tråkigt problem men jag fann inte någon annan lösning till det som stöddes av 000webhost.
+Hade ett ganska stort problem med 000webhost då det inte stödde "curl" som jag använde för att kolla att den URL man skickar in när man byter bild är en bild. Jag fick därför istället bara kolla så att man skickar in en url och sätta det till visningsbild oavsett om det leder till en bild eller ej. Det kan därför bara bli en broken link som bild. Detta var ett tråkigt problem men jag fann inte någon annan lösning till det som stöddes av 000webhost.
 
 Att testa AI'n jag gjorde krävde en hel del testningar för att finna buggar. Jag fann ett par som man kunde utnyttja för att vinna 75-90% av rundorna man körde men tog bort dessa och har sedan dess inte funnit några. Inga klasskamrater har heller funnit någon sådan exploit.
+
